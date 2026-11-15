@@ -3,6 +3,26 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 ---
+## [2.0.6](https://gitlab.fold.land/tools/strapi-plausible/compare/v2.0.5..v2.0.6) - 2026-11-15
+
+### 🔨 Refactoring
+
+- migrate zod to @strapi/utils - ([7c453ab](https://gitlab.fold.land/tools/strapi-plausible/commit/7c453abd5348144b1566909b758e02758c542565)) - @Nikolas Rimikis
+
+### 🔧 Chores
+
+- **(deps)** update all non-major dependencies - ([95caa69](https://gitlab.fold.land/tools/strapi-plausible/commit/95caa695964af33ad340ac6c178eb9b9319b3406)) - @renovate
+
+
+
+
+#### Statistics
+- 2 commit(s) contributed to the release.
+- 5 day(s) passed between the first and last commit.
+- 2 commit(s) parsed as conventional.
+- 0 linked issue(s) detected in commits.
+- 10 day(s) passed between releases.
+---
 ## [2.0.5](https://gitlab.fold.land/tools/strapi-plausible/compare/v2.0.4..v2.0.5) - 2026-11-05
 
 ### 🐛 Bug Fixes & Optimizations
