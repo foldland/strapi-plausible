@@ -3,6 +3,26 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 ---
+## [2.0.7](https://gitlab.fold.land/tools/strapi-plausible/compare/v2.0.6..v2.0.7) - 2026-12-19
+
+### 🔧 Chores
+
+- **(deps)** update all non-major dependencies - ([31a5cd4](https://gitlab.fold.land/tools/strapi-plausible/commit/31a5cd448d285b4cb99e5ee40a0007b77b40b5a6)) - @renovate
+- **(deps)** lock file maintenance - ([1871d73](https://gitlab.fold.land/tools/strapi-plausible/commit/1871d73f0624fd8b662490f68d7b2b33f6424362)) - @renovate
+- **(deps)** update all non-major dependencies - ([92b94d0](https://gitlab.fold.land/tools/strapi-plausible/commit/92b94d06a73720fbfd9666de0bbe5ff5c723ac3d)) - @renovate
+- **(deps)** lock file maintenance - ([fcb8aed](https://gitlab.fold.land/tools/strapi-plausible/commit/fcb8aed76a840dc8aa1b73301d598c4ad169faf5)) - @renovate
+- **(deps)** update all non-major dependencies - ([87f2395](https://gitlab.fold.land/tools/strapi-plausible/commit/87f2395bf20ede59d8c834a0cf1222ea05fee8f1)) - @renovate
+- **(deps)** lock file maintenance - ([e3d40f0](https://gitlab.fold.land/tools/strapi-plausible/commit/e3d40f087863d23a80c32a6f7c73c8c066a8ed35)) - @renovate
+- **(deps)** update all non-major dependencies - ([4afeece](https://gitlab.fold.land/tools/strapi-plausible/commit/4afeeceb3e260ce1cc66a1b8e3aacb9798dc4436)) - @Renovate Bot
+- **(deps)** lock file maintenance - ([cc62ccd](https://gitlab.fold.land/tools/strapi-plausible/commit/cc62ccde6af0ec966f64bfe9e6c33a0326f5897f)) - @renovate
+
+#### Statistics
+- 8 commit(s) contributed to the release.
+- 33 day(s) passed between the first and last commit.
+- 8 commit(s) parsed as conventional.
+- 0 linked issue(s) detected in commits.
+- 34 day(s) passed between releases.
+---
 ## [2.0.6](https://gitlab.fold.land/tools/strapi-plausible/compare/v2.0.5..v2.0.6) - 2026-11-15
 
 ### 🔨 Refactoring
@@ -12,9 +32,6 @@ All notable changes to this project will be documented in this file. See [conven
 ### 🔧 Chores
 
 - **(deps)** update all non-major dependencies - ([95caa69](https://gitlab.fold.land/tools/strapi-plausible/commit/95caa695964af33ad340ac6c178eb9b9319b3406)) - @renovate
-
-
-
 
 #### Statistics
 - 2 commit(s) contributed to the release.
@@ -46,9 +63,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** update node.js to v26 - ([bf71d17](https://gitlab.fold.land/tools/strapi-plausible/commit/bf71d179bc3cfaa5e3aa1971d2babdae8eabf76b)) - @renovate
 - **(deps)** update node.js to v26 - ([6ee557f](https://gitlab.fold.land/tools/strapi-plausible/commit/6ee557f2755ce6c25fedb7b00ec96b3f027653ed)) - @renovate
 
-
-
-
 #### Statistics
 - 15 commit(s) contributed to the release.
 - 66 day(s) passed between the first and last commit.
@@ -72,9 +86,6 @@ All notable changes to this project will be documented in this file. See [conven
 - **(deps)** update all non-major dependencies - ([05123e4](https://gitlab.fold.land/tools/strapi-plausible/commit/05123e4bbf2ea472728f78eb3a89bb13904ab177)) - @renovate
 - widen dependency ranges - ([99a2c6a](https://gitlab.fold.land/tools/strapi-plausible/commit/99a2c6aceebe97e3f7d7d394f224daca783ad80e)) - @nikolas.rimikis
 
-
-
-
 #### Statistics
 - 8 commit(s) contributed to the release.
 - 11 day(s) passed between the first and last commit.
@@ -90,12 +101,11 @@ All notable changes to this project will be documented in this file. See [conven
 
 #### New Contributors ❤️
 
-
-* @Nikolas Rimikis made their first contribution  in !12
-* @Release Magician 🪄 made their first contribution 
-* @renovate made their first contribution 
-* @Renovate Bot made their first contribution  in !7
-* @nikolas.rimikis made their first contribution 
+* @Nikolas Rimikis made their first contribution in !12
+* @Release Magician 🪄 made their first contribution
+* @renovate made their first contribution
+* @Renovate Bot made their first contribution in !7
+* @nikolas.rimikis made their first contribution
 
 #### Statistics
 - 1 commit(s) contributed to the release.
@@ -109,9 +119,6 @@ All notable changes to this project will be documented in this file. See [conven
 ### ⚙️ Miscellaneous
 
 - strapi v4 support - ([e6a8fdb](https://gitlab.fold.land/tools/strapi-plausible/commit/e6a8fdb0a0b9f987641778527aeb7e3258cf7575)) - @Douwe Pausma
-
-
-
 
 #### Statistics
 - 1 commit(s) contributed to the release.
@@ -127,9 +134,8 @@ All notable changes to this project will be documented in this file. See [conven
 
 #### New Contributors ❤️
 
-
-* @douwepausma made their first contribution 
-* @Douwe Pausma made their first contribution 
+* @douwepausma made their first contribution
+* @Douwe Pausma made their first contribution
 
 #### Statistics
 - 1 commit(s) contributed to the release.
