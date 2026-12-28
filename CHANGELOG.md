@@ -3,6 +3,21 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 ---
+## [2.0.8](https://gitlab.fold.land/tools/strapi-plausible/compare/v2.0.7..v2.0.8) - 2026-12-28
+
+### 🔧 Chores
+
+- **(deps)** update all non-major dependencies - ([a826b27](https://gitlab.fold.land/tools/strapi-plausible/commit/a826b27f50bf957c0a187d7c2316324f7d092bdc)) - @renovate
+- **(deps)** lock file maintenance - ([4fd421c](https://gitlab.fold.land/tools/strapi-plausible/commit/4fd421cb3e123d834bd000a0d3e6587de8e97201)) - @renovate
+- **(deps)** update all non-major dependencies - ([e0fdf1c](https://gitlab.fold.land/tools/strapi-plausible/commit/e0fdf1c46ed60782871f76178e76951ebaa26286)) - @Renovate Bot
+
+#### Statistics
+- 3 commit(s) contributed to the release.
+- 7 day(s) passed between the first and last commit.
+- 3 commit(s) parsed as conventional.
+- 0 linked issue(s) detected in commits.
+- 9 day(s) passed between releases.
+---
 ## [2.0.7](https://gitlab.fold.land/tools/strapi-plausible/compare/v2.0.6..v2.0.7) - 2026-12-19
 
 ### 🔧 Chores
