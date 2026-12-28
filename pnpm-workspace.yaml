@@ -47,3 +47,6 @@ peerDependencyRules:
   allowedVersions:
     codemirror: 5.65.21
     date-fns: 2.30.0
+
+overrides:
+  axios@>=1.7.6 <1.21.0: ^1.21.0
